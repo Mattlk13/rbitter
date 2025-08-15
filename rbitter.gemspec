@@ -21,9 +21,9 @@ Gem::Specification.new do |spec|
 
 
   spec.add_dependency 'twitter', '~> 5.15'
-  spec.add_dependency 'json', '~> 1.7'
+  spec.add_dependency 'json', '>= 1.7', '< 3.0'
   spec.add_dependency 'ripl', '~> 0.7'
-  spec.add_dependency 'activerecord', '~> 4.2'
+  spec.add_dependency 'activerecord', '>= 4.2', '< 9.0'
 
   if RUBY_PLATFORM == 'java'
     spec.platform = 'java'
@@ -41,6 +41,6 @@ Gem::Specification.new do |spec|
   end
 
   spec.add_development_dependency "bundler", "~> 1.6"
-  spec.add_development_dependency "rake", "~> 10.0"
+  spec.add_development_dependency "rake", "~> 13.3"
   spec.add_development_dependency "rspec", "~> 3.3"
 end
